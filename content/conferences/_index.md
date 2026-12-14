@@ -28,6 +28,8 @@ The SAMO community invites nominations for the first edition of the **Sobol’ L
 *	A complete publication list;
 *	Up to two supporting letters from internationally recognized researchers.
   
+**Self-nominations are not permitted. Nominations are submitted by eligible nominators (university professors, senior academic or R&D researchers).**
+
 **Submission:** All nomination materials should be submitted as a single PDF file to: clementine.prieur@univ-grenoble-alpes.fr.
 
 **Deadline: 2 April 2027**. The laureate will be invited to deliver the Sobol’ Lecture as a plenary talk at the SAMO 2028 Conference in Skopje, North Macedonia (13–16 June 2028).
